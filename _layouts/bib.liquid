@@ -46,8 +46,9 @@
   {% endif %}
 
   <!-- Entry bib key -->
+  {% assign publication_type = entry.type | downcase %}
   {% assign publication_venue = entry.abbr | default: entry.journal | default: entry.booktitle | default: 'Other' | strip %}
-  <div id="{{ entry.key }}" data-venue="{{ publication_venue | escape }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
+  <div id="{{ entry.key }}" data-venue="{{ publication_venue | escape }}" data-publication-type="{{ publication_type }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
     <!-- Title -->
     <div class="title">{{ entry.title }}</div>
     <!-- Author -->
