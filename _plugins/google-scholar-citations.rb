@@ -40,7 +40,7 @@ module Jekyll
           sleep(rand(1.5..3.5))
 
           # Fetch the article page
-          doc = Nokogiri::HTML(URI.open(article_url, "User-Agent" => "Ruby/#{RUBY_VERSION}"))
+          doc = Nokogiri::HTML(URI(article_url).open("User-Agent" => "Ruby/#{RUBY_VERSION}"))
 
           # Attempt to extract the "Cited by n" string from the meta tags
           citation_count = 0
