@@ -58,6 +58,13 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/dataviz/";
               },
+            },{id: "dropdown-classes",
+              title: "classes",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/classes/";
+              },
             },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
         
           title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
@@ -274,6 +281,16 @@ ninja.data = [{
           description: "another project with an image 🎉",
           section: "Projects",handler: () => {
               window.location.href = "/projects/9_project.html";
+            },},{id: "teachings-data-science-fundamentals",
+          title: 'Data Science Fundamentals',
+          description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/data-science-fundamentals.html";
+            },},{id: "teachings-fpga101-from-reconfigurable-to-domain-specific-systems-063006",
+          title: 'FPGA101: From Reconfigurable to Domain-Specific Systems (063006)',
+          description: "A Passion in Action course at Politecnico di Milano on reconfigurable computing for domain-specific systems.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/fpga101/";
             },},{
         id: 'social-acm',
         title: 'ACM DL',
