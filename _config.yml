@@ -152,6 +152,8 @@ collections:
     output: true
   projects:
     output: true
+  teachings:
+    output: true
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
@@ -633,8 +635,8 @@ jekyll_get_json:
 
 jsonresume:
   - basics
-#  - work
-#  - education
+  - work
+  - education
 #  - publications
 #  - projects
 #  - volunteer

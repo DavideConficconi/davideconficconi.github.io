@@ -9,4 +9,6 @@ children:
     permalink: /projects/
   - title: datviz
     permalink: /dataviz/
+  - title: classes
+    permalink: /classes/
 ---
