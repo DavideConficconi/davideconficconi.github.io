@@ -24,8 +24,6 @@ nav_order: 3
 ### Graduate Students
 
 ##### Master Thesis
-- [Roberto A. Bertolini](https://github.com/MrIndeciso) (2024-): Page Walking Security (co-advised with [Lorenzo Binosi](https://github.com/LorenzoBinosi))
-- [Sera Conti](https://github.com/seraconti) (2026-): Quantum Systems Reliability, joint project with [Salahuddin Nur](https://scholar.google.com/citations?user=qb4qk4cAAAAJ&hl=en) (TU Delft) and University of Sao Paulo
 - [Juan Martin Sanchez Bardellini](https://github.com/jmsb505) (2026-): efficient ML models and systems on FPGA-based NPUs (co-advised with [Claudio Di Salvo](https://github.com/Claxl))
 
 ##### Research Projects
@@ -43,6 +41,8 @@ nav_order: 3
 ### Graduate Students
 
 ##### Master Thesis
+- [Roberto A. Bertolini](https://github.com/MrIndeciso) (2024-2026): Page Walking Security (co-advised with [Lorenzo Binosi](https://github.com/LorenzoBinosi))
+- [Sera Conti](https://github.com/seraconti) (2026): Quantum Systems Reliability, joint project with [Salahuddin Nur](https://scholar.google.com/citations?user=qb4qk4cAAAAJ&hl=en) (TU Delft) and University of Sao Paulo
 - [Valentino Guerrini](https://github.com/ValentinoGuerrini) (2023-2026): Fully Homomorphic Encryption Accelerator on Embedded and High-end FPGAs (co-adivsed with [Giuseppe Sorrentino](https://github.com/GiuseppeSorrentino99))
 - [Pier Guido Seno](https://github.com/pierzeno) (2026): compilation and execution of regex on heterogeneous systems (co-advised with [Giuseppe Sorrentino](https://github.com/GiuseppeSorrentino99))
 - [Giacomo Brunetta](https://github.com/giacomo-brunetta) (2024-2026): vectorized logarithm and spatial accelerators (co-advised with [Giuseppe Sorrentino](https://github.com/GiuseppeSorrentino99))
