@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", function () {
     { category: "posters", label: "Posters" },
   ];
   const venueOrder = [
-    "ASPLOS"
+    "ASPLOS",
     "HPCA",
     "SIGMETRICS",
     "DAC",
